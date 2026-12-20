@@ -1,8 +1,8 @@
 # Skill Router
 
-Based on millions of real user conversations, correct skill routing prior to an Agent final reply is a strong predictor of satisfactory agent output.
+Based on millions of user conversations, correct skill routing prior to an Agent final reply is a strong predictor of satisfactory agent output.
 
-This demo evaluates a lightweight skill router built with an older, low-cost commercial LLM and a few-shot prompt. The prompt uses balanced sampling of real user conversations across 63 skills in a registry.
+This demo evaluates a lightweight skill router built with an older, low-cost commercial LLM and a few-shot prompt. The prompt uses balanced sampling of user conversations across 63 skills in a registry.
 
 ## Evaluation Methodology
 
