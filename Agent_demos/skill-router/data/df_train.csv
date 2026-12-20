@@ -1,0 +1,13 @@
+session_id,message_count,invoked_skills,invoked_tools,first_message_preview,context_before_skill_text,weighted_average,ttfmr_seconds,ttfmr_minutes,good/bad,first_invoked_skill
+demo-train-001,1,"[""books_health""]",[],Find uncategorized entries in this sample ledger.,user: Find uncategorized entries in this sample ledger.,100,0.9,0.015,good,books_health
+demo-train-002,1,"[""books_health""]",[],Which example transactions are missing categories?,user: Which example transactions are missing categories?,100,1.1,0.0183,good,books_health
+demo-train-003,1,"[""create_invoice_skill""]",[],Draft an invoice for three hours of design work at $80 per hour.,user: Draft an invoice for three hours of design work at $80 per hour.,100,1.3,0.0217,good,create_invoice_skill
+demo-train-004,1,"[""create_invoice_skill""]",[],Create an invoice for a fictional consulting service.,user: Create an invoice for a fictional consulting service.,100,1.5,0.025,good,create_invoice_skill
+demo-train-005,1,"[""crm_customers""]",[],Add a customer profile for Sample Co.,user: Add a customer profile for Sample Co.,100,0.7,0.0117,good,crm_customers
+demo-train-006,1,"[""crm_customers""]",[],Create a customer entry for Demo Bakery.,user: Create a customer entry for Demo Bakery.,100,0.9,0.015,good,crm_customers
+demo-train-007,1,"[""payroll_help""]",[],How do I correct a time entry in a demo payroll?,user: How do I correct a time entry in a demo payroll?,100,1.1,0.0183,good,payroll_help
+demo-train-008,1,"[""payroll_help""]",[],Explain how to update a withholding setting in the sample payroll.,user: Explain how to update a withholding setting in the sample payroll.,100,1.3,0.0217,good,payroll_help
+demo-train-009,1,"[""risk_money_review""]",[],Why might a sample deposit be delayed?,user: Why might a sample deposit be delayed?,100,1.5,0.025,good,risk_money_review
+demo-train-010,1,"[""risk_money_review""]",[],Show steps to review a delayed test deposit.,user: Show steps to review a delayed test deposit.,100,0.7,0.0117,good,risk_money_review
+demo-train-011,1,"[""payroll_tax_setup""]",[],Where can I review tax setup status in a demo account?,user: Where can I review tax setup status in a demo account?,100,0.9,0.015,good,payroll_tax_setup
+demo-train-012,1,"[""payroll_tax_setup""]",[],How do I check settings for a sample payroll tax account?,user: How do I check settings for a sample payroll tax account?,100,1.1,0.0183,good,payroll_tax_setup

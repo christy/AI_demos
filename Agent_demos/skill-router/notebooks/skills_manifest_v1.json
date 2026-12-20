@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "name": "accounting-nsf",
+      "short_description": "Record a Non-Sufficient Funds (NSF) / bounced check event: reverse the bank balance and A/R via an expense, unapply the original invoice from the payment and apply the expense to the payment, and record the bank NSF fee as a separate expense."
+    },
+    {
+      "name": "accounting-nsf-undo",
+      "short_description": "Reverses a previously recorded NSF (bounced check) event by voiding the NSF Reversal Expense and NSF Bank Fee Expense, then restoring the original Receive Payment linkage to the invoice so the invoice is marked paid again."
+    },
+    {
+      "name": "accounting_business_expense",
+      "short_description": "Record a business expense by creating a journal entry (debit expense, credit owner equity/contribution) for personal-fund payments, or directing the customer to the Banking UI for business-fund payments to help the customer connect their bank and add the transaction. Auto-selects accounts from Chart of Accounts when recording a journal entry."
+    },
+    {
+      "name": "accounting_fixed_asset_depreciation",
+      "short_description": "Set up a fixed asset depreciation schedule \u2014 locate the Bill or Expense transaction, check for existing fixed assets, reclassify non-fixed-asset lines to the correct fixed asset account, collect the depreciation parameters (useful life, in-service date, depreciation method, depreciation expense account and accumulated depreciation account), present a draft schedule for review, and create the fixed asset for each line. If the transaction has multiple lines, process them one at a time."
+    },
+    {
+      "name": "accounting_fixed_asset_depreciation_ies",
+      "short_description": "Sets up fixed asset depreciation schedules for IES companies. Locates the Bill or Expense transaction, reclassifies non-fixed-asset lines to the correct fixed asset account, collects depreciation parameters (useful life, in-service date, method, expense and accumulated depreciation accounts), presents a draft schedule for review, and creates the fixed asset after confirmation. Use for IES company users; non-IES users are routed to accounting_fixed_asset_depreciation."
+    },
+    {
+      "name": "accounting_prepaid_expense_amortization",
+      "short_description": "Set up a prepaid expense amortization schedule \u2014 locate the Bill, Expense, or Journal Entry transaction, check for existing vendor policies, check for existing schedules, reclassify non-prepaid-asset lines to the correct prepaid asset account, collect the amortization parameters (benefit period, expense account, amortization method, amortization frequency, and entry date preference), generate and present a draft schedule for review, save it after user confirmation, and optionally save a vendor policy for recurring amortization. If the transaction has multiple prepaid lines, process them one at a time."
+    },
+    {
+      "name": "accounting_prepaid_expense_amortization_ies",
+      "short_description": "Sets up prepaid expense amortization schedules for IES companies. Locates the Bill, Expense, or Journal Entry transaction, reclassifies non-prepaid-asset lines, collects amortization parameters, generates a draft schedule for review, and saves it after user confirmation. Optionally saves a vendor policy for recurring amortization. Use for IES company users; non-IES users are routed to accounting_prepaid_expense_amortization."
+    },
+    {
+      "name": "bank_connect",
+      "short_description": "Guide the user to connect their bank account to QuickBooks for automatic transaction import."
+    },
+    {
+      "name": "books_health",
+      "short_description": "Detect bookkeeping data errors \u2014 find pending transactions, disconnected bank feeds, uncategorized transactions, prepaid expenses, category inconsistencies, potential fixed assets, unpaid invoices over 180 days, unreconciled transactions, undeposited funds, and unapplied payments. Not for financial performance, revenue trends, or how the business is doing."
+    },
+    {
+      "name": "compensation_earned",
+      "short_description": "Adds, reduces, or removes a one-time dollar-amount pay item (bonus, reimbursement, commission, tips) for an employee's paycheck."
+    },
+    {
+      "name": "create_bill_from_document_skill",
+      "short_description": "Create a bill in QuickBooks from an attached document (PDF, image, or other supported file)."
+    },
+    {
+      "name": "create_invoice_skill",
+      "short_description": "Create new invoices from scratch in QuickBooks. Automatically resolves customers and products by name via the retrieval skill, creates them if they don't exist, and looks up unit prices. Use this only when the user wants a brand new invoice \u2014 if an invoice already exists in the conversation and the user wants to modify it (add items, change tax, update amounts), use update_invoice_skill instead."
+    },
+    {
+      "name": "create_report",
+      "short_description": "Use this skill when the user's intent is to create a report \u2014 they want a named or customized report as output, not a computed answer or explanation.\n\n  This applies even when the report creation request includes: filters (by customer, vendor, date, account, class), grouping (by month, quarter, year, customer, class), splits, projections, or complex column requirements. All of these are report customizations \u2014 not analytical questions.\n\n  Available reports: Transaction List, Profit and Loss, Balance Sheet, Sales, Statement of Cash Flows,\n  A/P Aging Summary, A/R Aging Summary, Open Invoices, Unpaid Bills, Expense, Income, Invoices, Bill, Purchase,\n  Inventory Valuation, Customer Detail, Vendor Detail, Estimates VS Actuals, Project Income Detail and more.\n\n  - Multiple reports in one turn also belong here.\n  - Requests to \"compare\" named reports across periods (e.g. \"compare balance sheets for 2023-2025\") are report creation requests \u2014 ONLY when the user explicitly asks to generate or run a named comparison report.\n  - A trigger action verb (run, generate, pull, create, build, give) along with the explicit report name and \"report\" word is needed.\n\n  **Do NOT use this skill for:**\n    - Any question starting with (What, How, Why, Who, Which, Where, Are there) \u2014 even when they mention financial entities.\n    - \"Show me [data]\" without the word \"report\" is NOT a report creation request.\n    - Questions asking for a computed value, metric, or lookup: \"How much did I spend on telephone?\", \"What is my gross profit?\", \"Who are my top customers?\"\n    - Open-ended analysis: \"What's driving my cash flow?\", \"Which vendor am I spending most with?\"\n    - Trend or analytical comparison questions: \"how has COGS changed?\", \"Are there any expenses over $500 this month compared to last month?\"\n    - Filtering/lookup questions that mention report-like nouns (invoices, bills, expenses, liabilities, equity, income) WITHOUT asking to run/generate/create a report artifact\n    - If the question can be answered with a number, list, or computed total \u2014 not a report artifact"
+    },
+    {
+      "name": "crm_customers",
+      "short_description": "Create or update customer records in QuickBooks."
+    },
+    {
+      "name": "crm_notes",
+      "short_description": "Add, view, and update notes on CRM customers and leads."
+    },
+    {
+      "name": "crm_tasks",
+      "short_description": "Add, view, and update tasks on customers and leads. Supports creating tasks with a name, due date, and priority; searching tasks by status, priority, or keyword; and updating any task field \u2014 priority (low/medium/high/urgent), due date, status (open/in progress/complete), or task name."
+    },
+    {
+      "name": "customer_refund_analysis",
+      "short_description": "Refund decision wizard: identifies the original transaction, classifies it (Sales Receipt vs Invoice, paid vs unpaid), presents resolution options to the user, and routes to the correct execution skill (issue funds or issue credit). Does not create any transactions \u2014 analysis and routing only."
+    },
+    {
+      "name": "customer_refund_issue_credit",
+      "short_description": "Executes credit memo creation after customer_refund_analysis has confirmed the credit path. Creates a Credit Memo \u2014 either as a standing credit for later use, or applied to open invoices. Continuation skill only; not a direct entry point."
+    },
+    {
+      "name": "customer_refund_issue_funds",
+      "short_description": "Create a Refund Receipt to return funds directly to the customer. Used when the original transaction is a Sales Receipt, or when the user selects 'Issue funds directly' for a paid or unpaid invoice."
+    },
+    {
+      "name": "customer_refund_undo",
+      "short_description": "Reverses a previously issued customer refund or credit by voiding the created transactions. Handles both refund paths: voids a Refund Receipt (issue-funds path), or voids a Credit Memo and any linked Receive Payment invoice applications (issue-credit path)."
+    },
+    {
+      "name": "delete_invoice_skill",
+      "short_description": "Delete invoices from QuickBooks. Resolves the invoice by number or from conversation context, confirms with the user before proceeding since deletion cannot be undone, and removes the invoice. Use this when the user asks to delete, remove, cancel, or get rid of an invoice \u2014 only works on draft, open, or unsent invoices."
+    },
+    {
+      "name": "duplicate_invoice_skill",
+      "short_description": "Duplicate an existing invoice in QuickBooks to create a copy with today's date. Resolves the source invoice, creates a complete copy with a new reference number and recalculated due date, and preserves all line items, customer, tax settings, and terms. Also handles duplicate-with-modifications in a single call \u2014 discount, price, quantity, customer, due date, terms, memo, email \u2014 applied via the `overrides` parameter on `duplicate_invoice`. Use this when the user asks to copy, clone, or duplicate an invoice \u2014 including duplicating for a different customer, duplicating in bulk, or duplicating while changing fields in the same request."
+    },
+    {
+      "name": "enter_hours",
+      "short_description": "Records hours worked, overtime, sick pay, vacation, PTO, holiday pay, or bereavement hours for an employee's paycheck."
+    },
+    {
+      "name": "file_conversation",
+      "short_description": "Answer questions about uploaded files: totals, percentages, counts, averages, lookups, and analysis from PDFs, CSVs, Excel, or images (invoices, reports, spreadsheets). Use when the user asks about data inside a file they attached."
+    },
+    {
+      "name": "financial_business_advisor",
+      "short_description": "Generate actionable, data-backed recommendations and step-by-step plans when the user needs to decide what to do, what to fix, where to cut, or how to grow. Covers revenue growth strategies, cost reduction priorities, cash flow turnaround plans, hiring and compensation decisions, profitability levers, and business investment choices. Complements business_insights_skill and report by turning gathered financial data into validated, forward-looking guidance."
+    },
+    {
+      "name": "financial_planning",
+      "short_description": "Purely project future financial outcomes \u2014 computes what numbers WILL look like under a defined change, with no strategic advice. Use as a SINGLE STEP for: three-way forecasts (P&L, Balance Sheet, Cash Flow), driver-based projection scenarios, company-wide P&L / Balance Sheet budgets derived from a forecast, and SWOT analysis. Also use for ANY projection question \u2014 any question asking 'what will happen if', 'how will X change if', 'what will my X be if', or 'if I do Y, what will the financial result be' that involves a defined change to costs, pricing, headcount, COGS, or specific operational parameters (such as rent, financing payments, or expense ratios) to compute a quantitative outcome. Not for project-level budgets tied to a specific customer project or job (e.g., construction project budgets covering project revenue, direct costs, overhead, and cash flow for that project) \u2014 those are QuickBooks Project budgets and are out of scope for this skill. Not for decision-making questions asking 'should I', 'can I afford', 'can we afford', or 'what should we do/focus on'. Not for business recommendations, growth strategies, or advisory questions about what to do or how to improve. Not for current business health assessments, readiness checks, or historical multi-report analysis. Not for analyzing or comparing historical data already fetched. Do NOT pre-fetch reports or run data analysis before loading this skill."
+    },
+    {
+      "name": "invoice_write_off_analysis",
+      "short_description": "Determines write-off eligibility: analyzes overdue invoices, projects bad debt impact, and routes to the correct execution skill based on sales tax. Does NOT execute the write-off itself \u2014 analysis and routing only."
+    },
+    {
+      "name": "invoice_write_off_execute",
+      "short_description": "Executes invoice write-offs using the invoiceWriteOffUsingCreditMemoWorkflow \u2014 handles both tax and non-tax cases in a single skill. Groups invoices by (customer, hasTax), calls the workflow once per group, and shows the completion summary. Routed to automatically by invoice_write_off_verify. Continuation skill only; not a direct entry point."
+    },
+    {
+      "name": "invoice_write_off_undo",
+      "short_description": "Reverses an invoice write-off by voiding the Credit Memo and Receive Payment, reopening the original invoice balance. Works for both taxed and non-taxed write-offs."
+    },
+    {
+      "name": "invoice_write_off_verify",
+      "short_description": "Verifies that the required Bad Debt expense account and product/service items exist before executing a write-off. If missing, offers to create them with user confirmation. Routed to automatically by invoice_write_off_analysis. Continuation skill only; not a direct entry point."
+    },
+    {
+      "name": "lending_skill",
+      "short_description": "Answer QBO Capital lending and business credit card: offers, eligibility factors, loan servicing, and general lending knowledge. Do NOT answer from memory or general knowledge alone for any loan account data \u2014 it is user-specific and must come from get_loans_info."
+    },
+    {
+      "name": "manage-payroll-run",
+      "short_description": "Run and submit payroll. Handles the end-to-end payroll run flow: on a fresh request, renders a compact pre-submit summary inline (totals, per-employee rows, anomalies, blockers, excluded employees) and asks the user to confirm. On post-summary confirmation (e.g. 'yes, submit it'), submits the payroll inline and renders a success confirmation."
+    },
+    {
+      "name": "mc_brand_kit",
+      "short_description": ""
+    },
+    {
+      "name": "mc_brand_setup",
+      "short_description": ""
+    },
+    {
+      "name": "mc_campaign",
+      "short_description": ""
+    },
+    {
+      "name": "mc_insights",
+      "short_description": "Answers natural-language questions about Mailchimp marketing performance \u2014 campaigns, contacts, revenue, audiences, products, SMS, A/B tests, ecommerce funnel. Pulls real data from the warehouse via the query_insights tool and renders CSV tables as markdown. Use for analytics questions; use mc_campaign for planning or creating campaigns instead."
+    },
+    {
+      "name": "mc_segment",
+      "short_description": "Creates Mailchimp audience segments from natural-language descriptions. Use when the user wants to build, define, preview, or save a segment of contacts (e.g. 'create a segment of contacts who opened an email in the last 30 days', 'segment my high-value buyers'). Generates the segment, previews its size, confirms with the user, then saves it. Use mc_insights for read-only analytics questions instead \u2014 this skill builds segments."
+    },
+    {
+      "name": "onboarding_collect_priorities",
+      "short_description": "Priorities sub-step of the onboarding_workflow. Collects the user's top QuickBooks setup priorities, saves them, and MUST hand control back to onboarding_workflow via load_skill('onboarding_workflow') so the workflow can continue to bank-connect and celebration. This skill is not the end of onboarding."
+    },
+    {
+      "name": "onboarding_collect_profile",
+      "short_description": "Business-profile sub-step of the onboarding_workflow. Collects business name, type, industry, and employee size, saves the profile, and MUST hand control back to onboarding_workflow via load_skill('onboarding_workflow') so the workflow can continue to priorities, bank-connect, and celebration. This skill is not the end of onboarding."
+    },
+    {
+      "name": "onboarding_skill",
+      "short_description": "Guides new users through QuickBooks company setup. Activates only when system_page_context contains requires_onboarding true. Checks onboarding status, collects missing business profile fields, and saves the profile before proceeding with the original request."
+    },
+    {
+      "name": "onboarding_workflow",
+      "short_description": "Central orchestrator (router) for the multi-step QuickBooks onboarding journey. Decides which onboarding step the user is on and dispatches to the right sub-skill or inline action. Routes business_profile -> onboarding_collect_profile, priorities -> onboarding_collect_priorities, then runs bank_connect inline (render_bank_connect) and celebration inline (render_celebration_card) as the final two steps. Sub-skills MUST return here via load_skill('onboarding_workflow') when their step is complete; this skill re-evaluates onboarding state on every entry. Load this skill whenever the user starts onboarding, resumes onboarding, or a sub-skill hands control back."
+    },
+    {
+      "name": "panel_preferences_skill",
+      "short_description": "Stop or start this chat from opening automatically. Use when the user wants to turn off, mute, disable, or re-enable the business Intelligence chat panel showing up automatically."
+    },
+    {
+      "name": "payroll_help",
+      "short_description": "Payroll help and guidance \u2014 how-to steps, data lookups, and troubleshooting for QuickBooks Online Payroll. Covers employee pay, deductions, garnishments, employee tax setup/W-4, work location, pay schedules, PTO, timesheets, employment details, employee lifecycle, department and manager info, payroll runs, auto payroll, paychecks, correction to paychecks, direct deposits, and company setup. Answers are personalized with the company's actual data."
+    },
+    {
+      "name": "payroll_tax_debits",
+      "short_description": "Retrieve and explain employer payroll tax debits and credits \u2014 bank withdrawals, tax breakdowns, returned/failed debits, and re-debits. You MUST load this skill for any question about bank debits for payroll taxes \u2014 do NOT answer from memory or general knowledge alone. Payroll tax debit data is user-specific."
+    },
+    {
+      "name": "payroll_tax_filings",
+      "short_description": "Retrieve and explain payroll tax filing status, form submissions, rejections, due dates, e-file enrollment, W-2 lifecycle, AutoTax behavior, corrections, amendments, FUTA credit reduction, document downloads, and tax form code lookups. Covers federal employee payroll forms (940, 941, 943, 944, W-2, W-3) and all state returns. Does NOT cover 1099 forms. You MUST load this skill for any question about filings, form types or codes, W-2s, archived forms, FUTA credit reduction, or filing compliance \u2014 do NOT answer from memory or general knowledge alone. Filing data is user-specific."
+    },
+    {
+      "name": "payroll_tax_metadata_search",
+      "short_description": "Look up payroll tax payment group metadata for a jurisdiction. Use when the user asks which payroll tax payment groups exist for a state or federal, or when you need a payment group ID before querying other payroll tax tools."
+    },
+    {
+      "name": "payroll_tax_payments",
+      "short_description": "Retrieve and explain payroll tax payment amounts, statuses, liabilities, and history for all US jurisdictions. You MUST load this skill for any question about payroll tax payments \u2014 do NOT answer from memory or general knowledge alone. Payroll tax payment data is user-specific."
+    },
+    {
+      "name": "payroll_tax_setup",
+      "short_description": "Retrieve and explain employer payroll tax setup status, deficiencies, rates, e-sign/POA, e-services enrollment, autotax/autopay configuration, tax account numbers, employer-level tax exemptions (SUI, PFML, withholding, ETT, full jurisdiction), and state/local registration. You MUST load this skill for any question about employer payroll tax setup, managing or disabling autotax/autopay, state tax account numbers, employer tax exemptions, or navigating payroll tax settings \u2014 do NOT answer from memory or general knowledge alone. Payroll tax setup data is user-specific and personalized answers require loading this skill."
+    },
+    {
+      "name": "portfolio_insights",
+      "short_description": "Firm Portfolio Agent: portfolio-wide health monitoring and advisory by synthesizing data across multiple client realms \u2014 compare clients, group by reports/segments, and answer portfolio-level questions."
+    },
+    {
+      "name": "project_plan",
+      "short_description": "Specialized skill for managing project lifecycles, including extracting data from uploaded documents, retrieving the profitability recommendation for the current batch, and creating one or more projects."
+    },
+    {
+      "name": "qrs_active_discovery",
+      "short_description": "Handles all QuickBooks Online plan and Payroll tier questions and direct upgrade requests: upgrading, comparing tiers, deciding which plan is right, whether a feature requires an upgrade, switching from a competitor payroll, comparing QuickBooks Payroll to competitors, and whether a higher tier is worth it. When a user says they want to upgrade or sign up for a plan, this skill responds with a personalized recommendation and a direct upgrade link."
+    },
+    {
+      "name": "report",
+      "short_description": "Answers open-ended analytical questions about QBO data and project-related informational questions. Useful for listing, breakdown, analysis, lookup, aggregation of this data.\nKey reports to use: Transaction List, Profit and Loss, Balance Sheet, Sales, Statement of Cash Flows, A/P Aging Summary, A/R Aging Summary, Open Invoices, Unpaid Bills, Expense, Invoices, Bill, Purchase, Inventory Valuation, Customer Detail, Vendor Detail, Estimates VS Actuals, Project Income Detail, Project Cost Detail and more\n\nAlso the go-to skill for peer benchmarking, industry comparisons, and all prospective business planning questions \u2014 including expected revenue, expenses, or profit for any business type, new business, new location, or geographic expansion. Use this skill for any question about opening a new location or expanding to a new region.\n**NEVER use this skill when the user's intent is to produce a report artifact.** Use create_report_skill instead. This is a HARD RULE to not use this skill if the user says create, run, show, generate, pull, build, or give me a report, regardless of any customizations (splits, filters, grouping, date ranges, comparisons, breakdowns) that follow.\nFor example, if the user asks queries like the ones below, please load \"create_report_skill\"\n  - \"create a balance sheet split by month\"\n  - \"run my P&L\", \"generate my balance sheet\", \"create A/R aging\"\n  - \"give me an expense report for this year\", \"run a transaction list split by customer\"\n  - \"create a report comparing this year vs last year\"\n  - Multiple reports in one turn\n  - Modifying an existing report (e.g. \"switch to cash basis\", \"split it by month\")"
+    },
+    {
+      "name": "retrieval",
+      "short_description": "Lists, counts, and retrieves transactions and entities directly from QBO data. Handles transaction lookups and listings \u2014 expenses, bills, invoices, sales, sales orders, purchase orders, estimates, payments, and credit card charges. Handles entity lookups \u2014 transactions, customers, vendors, employees, contractors, products, accounts, leads, sales tax rates, sales tax groups, sales tax classifications, payment methods (name lookups like \"find payment method Cash\" \u2192 `fetch_payment_methods_gql`), payment terms, and their details such as contact info, addresses, balances, and status. Supports filtering transactions by contact name, address, location, department, class, and custom fields. Also handles overdue/aging filtering, 1099 vendor lookups, fuzzy name search, inventory queries, payment history for specific invoices, and bank-feed queries (matched/excluded transactions)."
+    },
+    {
+      "name": "retrieve_bill",
+      "short_description": "AP liability records: view unpaid, overdue, partially paid, or paid-off bills and items pending review."
+    },
+    {
+      "name": "retrieve_bill_payments",
+      "short_description": "Queries AP bill payment disbursement records\u2014payments made or scheduled against bills. Handles bill payment history, payment status, and amounts paid to vendors. Not for unpaid bills owed (retrieve_bill) or vendor contact lookup (retrieval)."
+    },
+    {
+      "name": "review_payroll",
+      "short_description": "Reviews a draft or submitted payroll using mode-based routing. Selects one of four modes \u2014 DIRECT_ANSWER for focused questions, QUICK_SUMMARY for compact status checks, FULL_REVIEW for the full per-employee breakdown with anomalies and prior-period comparison, or HISTORICAL for submitted/comparison queries \u2014 and runs only the steps each mode requires."
+    },
+    {
+      "name": "risk_chargebacks",
+      "short_description": "Guide merchants through chargeback status, evidence, deadlines, and Resolution Center actions."
+    },
+    {
+      "name": "risk_money_review",
+      "short_description": "Help find missing money, explain fund holds and delayed/withheld deposits, handle Resolution Center cases with in-chat upload of required documents, and guide release steps."
+    },
+    {
+      "name": "send_invoice_skill",
+      "short_description": "Send invoices to customers via email from QuickBooks. Resolves the invoice by number or from conversation context, looks up the customer's email if not provided, and delivers the invoice. Use this when the user asks to send, email, or deliver an invoice \u2014 including implicit requests like \"send it\" or \"email that invoice\" after creating or updating one."
+    },
+    {
+      "name": "set-base-pay",
+      "short_description": "Set or change one or more employees' base pay (salary or hourly rate)."
+    },
+    {
+      "name": "setup_phase",
+      "short_description": "Standalone skill for adding phases (also known as milestones) to existing projects. Handles natural language input, document-based phase extraction, project name resolution, and follow-up context from prior turns."
+    },
+    {
+      "name": "skill_creator_skill",
+      "short_description": "Creates, schedules, or manages a Custom Skill (also called a Custom Workflow) \u2014 a saved sequence business Intelligence re-runs later on demand or on a schedule. Triggers on natural phrasings such as \"schedule this analysis to run weekly\", \"save this analysis as a recurring workflow\", \"run this analysis every week\", \"save this as a weekly books health check\" (for diagnostic workflows), \"create skill: \u2026\", \"create workflow: \u2026\", or direct user requests like \"do I have any custom skills\".\nAlso handles Skill Templates \u2014 pre-built workflows users can activate to get started without authoring from scratch (e.g. \"show me skill templates\", \"what templates are available\", \"activate a skill template\"). Templates reduce time-to-first-skill and are the recommended starting point for new Custom Skill users.\n\"Skill\" and \"workflow\" are interchangeable here \u2014 both routes lead to this skill. Does NOT generate reports from scratch (use create_report for \"run/generate a [named] report\") and does NOT answer analytical questions (use report for \"what/who/why/which/how\"). This skill turns a workflow the user just ran, just described, or picked from a template, into a saved, replayable Custom Skill."
+    },
+    {
+      "name": "uk_income_tax_digital",
+      "short_description": "Manage Making Tax Digital (MTD) for Income Tax \u2014 the UK government (HMRC) programme requiring digital record-keeping and quarterly tax submissions. Check HMRC registration status, quarterly submission deadlines, submission readiness (duplicates, account mapping, miscategorised expenses), self-assessment statements. Covers Income Tax Self Assessment only \u2014 not VAT returns or general QuickBooks how-to questions."
+    },
+    {
+      "name": "update_invoice_skill",
+      "short_description": "Modify existing invoices in QuickBooks \u2014 add or remove line items, change amounts, set prices, add taxes, update or set dates, apply discounts, change payment terms, update notes, set descriptions, or modify addresses. Use this whenever the user wants to change, update, or set anything on an invoice that already exists, including invoices just created in the current conversation. Also handles implicit requests like \"add another item\" or \"make all items taxable\" that reference the most recent invoice."
+    }
+  ]
+}
