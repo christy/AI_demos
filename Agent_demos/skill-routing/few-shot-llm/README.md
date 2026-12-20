@@ -15,7 +15,7 @@ Product names in the catalog and user chats are fictional.
 
 ## Results
 
-- Baseline (live agent, newer/more expensive LLMs): **68%** accuracy
+- Baseline (existing agent, newer/more expensive LLMs): **68%** accuracy
 - Experiment (few-shot router, older/lower-cost LLM): **79%** accuracy
 
 That was a **+16.2% relative improvement** in skill-routing accuracy just by adding a few examples into the prompt.
@@ -24,7 +24,7 @@ That was a **+16.2% relative improvement** in skill-routing accuracy just by add
 
 - Agent output quality might be improved up to 16% by adding a few-shot prompt technique - without upgrading to newer or more expensive LLMs.
 - Offloading intent/skill routing to a smaller, cheaper model could reduce both inference costs and response time before the final agent reply.
-- A self-improving feedback loop: Continuously sampling recent production conversations might keep the skill router aligned with shifting user behavior and newly added skills.
+- A self-improving feedback loop: Continuously sampling recent conversations might keep the skill router aligned with shifting user behavior and newly added skills.
 
 ## Run
 
