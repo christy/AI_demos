@@ -1,0 +1,5 @@
+session_id,message_count,invoked_skills,invoked_tools,first_message_preview,context_before_skill_text,weighted_average,ttfmr_seconds,ttfmr_minutes,good/bad,first_invoked_skill
+demo-test-001,1,"[""risk_money_review""]",[],What can cause a test transfer to arrive later than expected?,user: What can cause a test transfer to arrive later than expected?,100,0.9,0.015,good,risk_money_review
+demo-test-002,1,"[""payroll_tax_setup""]",[],Explain how to review a sample employer tax setting.,user: Explain how to review a sample employer tax setting.,100,1.1,0.0183,good,payroll_tax_setup
+demo-test-003,1,"[""books_health""]",[],Find example expenses that have not been categorized.,user: Find example expenses that have not been categorized.,100,1.3,0.0217,good,books_health
+demo-test-004,1,"[""crm_customers""]",[],Add a fictional supplier contact to the sample directory.,user: Add a fictional supplier contact to the sample directory.,100,1.5,0.025,good,crm_customers
