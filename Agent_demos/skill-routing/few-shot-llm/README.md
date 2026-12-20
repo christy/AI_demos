@@ -1,14 +1,14 @@
 # Skill Router
 
-Based on millions of user conversations, correct skill routing prior to an Agent final reply is a strong predictor of satisfactory agent output.
+Using data from multi-turn user/agent interactions, accurate skill routing before an agent's final reply is a strong predictor of satisfactory agent output.
 
-This demo evaluates a lightweight skill router built with an older, low-cost commercial LLM and a few-shot prompt. The prompt uses balanced sampling of user conversations across 63 skills in a registry.
+This demo evaluates a lightweight skill router built with an older, low-cost commercial LLM and a few-shot prompt. The prompt uses balanced sampling of user conversations across 63 skills in a fictional registry.
 
 ## Evaluation Methodology
 
-Once the user and agent complete the turns needed to determine intent, two approaches are compared against human-labeled ground truth:
+Once the user and agent complete the turns needed to determine intent, two approaches are compared against human identified correct skill-routing:
 
-- Baseline: The actual skill selected by the production agent using newer, more expensive LLMs.
+- Baseline: Existing skill routing.
 - Experiment: The skill selected by this demo's few-shot prompt + cheap, older LLM.
 
 Product names in the catalog and user chats are fictional.
@@ -18,7 +18,7 @@ Product names in the catalog and user chats are fictional.
 - Baseline (existing agent, newer/more expensive LLMs): **68%** accuracy
 - Experiment (few-shot router, older/lower-cost LLM): **79%** accuracy
 
-That was a **+16.2% relative improvement** in skill-routing accuracy just by adding a few examples into the prompt.
+That was a **+16.2% relative improvement** in skill-routing accuracy just by adding a few examples into the prompt. Results may vary on your own data.
 
 ## Implications
 
