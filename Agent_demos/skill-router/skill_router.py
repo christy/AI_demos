@@ -58,6 +58,16 @@ def load_registry(path: str | Path) -> dict[str, str]:
     return descriptions
 
 
+def validate_skill_response(response: str | None, descriptions: dict[str, str]) -> str:
+    """Validate a model response against the registry without changing the label."""
+    if response is None or not response.strip():
+        raise ValueError("The model returned an empty skill response")
+    skill = response.strip()
+    if skill not in descriptions:
+        raise ValueError(f"The model returned an unknown skill: {skill!r}")
+    return skill
+
+
 def _text(row: dict[str, str]) -> str:
     return (row.get("context_before_skill_text") or row["first_message_preview"]).strip()
 

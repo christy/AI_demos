@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from skill_router import build_prompt, evaluate, load_rows, predict
+from skill_router import build_prompt, evaluate, load_rows, predict, validate_skill_response
 
 
 class SkillRouterTests(unittest.TestCase):
@@ -45,6 +45,13 @@ class SkillRouterTests(unittest.TestCase):
             path.write_text("first_message_preview\nhello\n", encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "missing required columns"):
                 load_rows(path)
+
+    def test_validate_skill_response_accepts_only_registry_names(self):
+        registry = {"books_health": "Review books."}
+        self.assertEqual(validate_skill_response(" books_health\n", registry), "books_health")
+        for response in ("unknown_skill", "", None):
+            with self.subTest(response=response), self.assertRaises(ValueError):
+                validate_skill_response(response, registry)
 
 
 if __name__ == "__main__":
