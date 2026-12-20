@@ -19,7 +19,7 @@
     },
     {
       "name": "accounting_fixed_asset_depreciation_ies",
-      "short_description": "Sets up fixed asset depreciation schedules for IES companies. Locates the Bill or Expense transaction, reclassifies non-fixed-asset lines to the correct fixed asset account, collects depreciation parameters (useful life, in-service date, method, expense and accumulated depreciation accounts), presents a draft schedule for review, and creates the fixed asset after confirmation. Use for IES company users; non-IES users are routed to accounting_fixed_asset_depreciation."
+      "short_description": "Sets up fixed asset depreciation schedules for Enterprise Suite companies. Locates the Bill or Expense transaction, reclassifies non-fixed-asset lines to the correct fixed asset account, collects depreciation parameters (useful life, in-service date, method, expense and accumulated depreciation accounts), presents a draft schedule for review, and creates the fixed asset after confirmation. Use for Enterprise Suite company users; non-Enterprise Suite users are routed to accounting_fixed_asset_depreciation."
     },
     {
       "name": "accounting_prepaid_expense_amortization",
@@ -27,11 +27,11 @@
     },
     {
       "name": "accounting_prepaid_expense_amortization_ies",
-      "short_description": "Sets up prepaid expense amortization schedules for IES companies. Locates the Bill, Expense, or Journal Entry transaction, reclassifies non-prepaid-asset lines, collects amortization parameters, generates a draft schedule for review, and saves it after user confirmation. Optionally saves a vendor policy for recurring amortization. Use for IES company users; non-IES users are routed to accounting_prepaid_expense_amortization."
+      "short_description": "Sets up prepaid expense amortization schedules for Enterprise Suite companies. Locates the Bill, Expense, or Journal Entry transaction, reclassifies non-prepaid-asset lines, collects amortization parameters, generates a draft schedule for review, and saves it after user confirmation. Optionally saves a vendor policy for recurring amortization. Use for Enterprise Suite company users; non-Enterprise Suite users are routed to accounting_prepaid_expense_amortization."
     },
     {
       "name": "bank_connect",
-      "short_description": "Guide the user to connect their bank account to QuickBooks for automatic transaction import."
+      "short_description": "Guide the user to connect their bank account to LedgerNest for automatic transaction import."
     },
     {
       "name": "books_health",
@@ -43,11 +43,11 @@
     },
     {
       "name": "create_bill_from_document_skill",
-      "short_description": "Create a bill in QuickBooks from an attached document (PDF, image, or other supported file)."
+      "short_description": "Create a bill in LedgerNest from an attached document (PDF, image, or other supported file)."
     },
     {
       "name": "create_invoice_skill",
-      "short_description": "Create new invoices from scratch in QuickBooks. Automatically resolves customers and products by name via the retrieval skill, creates them if they don't exist, and looks up unit prices. Use this only when the user wants a brand new invoice \u2014 if an invoice already exists in the conversation and the user wants to modify it (add items, change tax, update amounts), use update_invoice_skill instead."
+      "short_description": "Create new invoices from scratch in LedgerNest. Automatically resolves customers and products by name via the retrieval skill, creates them if they don't exist, and looks up unit prices. Use this only when the user wants a brand new invoice \u2014 if an invoice already exists in the conversation and the user wants to modify it (add items, change tax, update amounts), use update_invoice_skill instead."
     },
     {
       "name": "create_report",
@@ -55,7 +55,7 @@
     },
     {
       "name": "crm_customers",
-      "short_description": "Create or update customer records in QuickBooks."
+      "short_description": "Create or update customer records in LedgerNest."
     },
     {
       "name": "crm_notes",
@@ -83,11 +83,11 @@
     },
     {
       "name": "delete_invoice_skill",
-      "short_description": "Delete invoices from QuickBooks. Resolves the invoice by number or from conversation context, confirms with the user before proceeding since deletion cannot be undone, and removes the invoice. Use this when the user asks to delete, remove, cancel, or get rid of an invoice \u2014 only works on draft, open, or unsent invoices."
+      "short_description": "Delete invoices from LedgerNest. Resolves the invoice by number or from conversation context, confirms with the user before proceeding since deletion cannot be undone, and removes the invoice. Use this when the user asks to delete, remove, cancel, or get rid of an invoice \u2014 only works on draft, open, or unsent invoices."
     },
     {
       "name": "duplicate_invoice_skill",
-      "short_description": "Duplicate an existing invoice in QuickBooks to create a copy with today's date. Resolves the source invoice, creates a complete copy with a new reference number and recalculated due date, and preserves all line items, customer, tax settings, and terms. Also handles duplicate-with-modifications in a single call \u2014 discount, price, quantity, customer, due date, terms, memo, email \u2014 applied via the `overrides` parameter on `duplicate_invoice`. Use this when the user asks to copy, clone, or duplicate an invoice \u2014 including duplicating for a different customer, duplicating in bulk, or duplicating while changing fields in the same request."
+      "short_description": "Duplicate an existing invoice in LedgerNest to create a copy with today's date. Resolves the source invoice, creates a complete copy with a new reference number and recalculated due date, and preserves all line items, customer, tax settings, and terms. Also handles duplicate-with-modifications in a single call \u2014 discount, price, quantity, customer, due date, terms, memo, email \u2014 applied via the `overrides` parameter on `duplicate_invoice`. Use this when the user asks to copy, clone, or duplicate an invoice \u2014 including duplicating for a different customer, duplicating in bulk, or duplicating while changing fields in the same request."
     },
     {
       "name": "enter_hours",
@@ -103,7 +103,7 @@
     },
     {
       "name": "financial_planning",
-      "short_description": "Purely project future financial outcomes \u2014 computes what numbers WILL look like under a defined change, with no strategic advice. Use as a SINGLE STEP for: three-way forecasts (P&L, Balance Sheet, Cash Flow), driver-based projection scenarios, company-wide P&L / Balance Sheet budgets derived from a forecast, and SWOT analysis. Also use for ANY projection question \u2014 any question asking 'what will happen if', 'how will X change if', 'what will my X be if', or 'if I do Y, what will the financial result be' that involves a defined change to costs, pricing, headcount, COGS, or specific operational parameters (such as rent, financing payments, or expense ratios) to compute a quantitative outcome. Not for project-level budgets tied to a specific customer project or job (e.g., construction project budgets covering project revenue, direct costs, overhead, and cash flow for that project) \u2014 those are QuickBooks Project budgets and are out of scope for this skill. Not for decision-making questions asking 'should I', 'can I afford', 'can we afford', or 'what should we do/focus on'. Not for business recommendations, growth strategies, or advisory questions about what to do or how to improve. Not for current business health assessments, readiness checks, or historical multi-report analysis. Not for analyzing or comparing historical data already fetched. Do NOT pre-fetch reports or run data analysis before loading this skill."
+      "short_description": "Purely project future financial outcomes \u2014 computes what numbers WILL look like under a defined change, with no strategic advice. Use as a SINGLE STEP for: three-way forecasts (P&L, Balance Sheet, Cash Flow), driver-based projection scenarios, company-wide P&L / Balance Sheet budgets derived from a forecast, and SWOT analysis. Also use for ANY projection question \u2014 any question asking 'what will happen if', 'how will X change if', 'what will my X be if', or 'if I do Y, what will the financial result be' that involves a defined change to costs, pricing, headcount, COGS, or specific operational parameters (such as rent, financing payments, or expense ratios) to compute a quantitative outcome. Not for project-level budgets tied to a specific customer project or job (e.g., construction project budgets covering project revenue, direct costs, overhead, and cash flow for that project) \u2014 those are LedgerNest Project budgets and are out of scope for this skill. Not for decision-making questions asking 'should I', 'can I afford', 'can we afford', or 'what should we do/focus on'. Not for business recommendations, growth strategies, or advisory questions about what to do or how to improve. Not for current business health assessments, readiness checks, or historical multi-report analysis. Not for analyzing or comparing historical data already fetched. Do NOT pre-fetch reports or run data analysis before loading this skill."
     },
     {
       "name": "invoice_write_off_analysis",
@@ -123,7 +123,7 @@
     },
     {
       "name": "lending_skill",
-      "short_description": "Answer QBO Capital lending and business credit card: offers, eligibility factors, loan servicing, and general lending knowledge. Do NOT answer from memory or general knowledge alone for any loan account data \u2014 it is user-specific and must come from get_loans_info."
+      "short_description": "Answer LedgerNest Capital lending and business credit card: offers, eligibility factors, loan servicing, and general lending knowledge. Do NOT answer from memory or general knowledge alone for any loan account data \u2014 it is user-specific and must come from get_loans_info."
     },
     {
       "name": "manage-payroll-run",
@@ -143,15 +143,15 @@
     },
     {
       "name": "mc_insights",
-      "short_description": "Answers natural-language questions about Mailchimp marketing performance \u2014 campaigns, contacts, revenue, audiences, products, SMS, A/B tests, ecommerce funnel. Pulls real data from the warehouse via the query_insights tool and renders CSV tables as markdown. Use for analytics questions; use mc_campaign for planning or creating campaigns instead."
+      "short_description": "Answers natural-language questions about CampaignHarbor marketing performance \u2014 campaigns, contacts, revenue, audiences, products, SMS, A/B tests, ecommerce funnel. Pulls real data from the warehouse via the query_insights tool and renders CSV tables as markdown. Use for analytics questions; use mc_campaign for planning or creating campaigns instead."
     },
     {
       "name": "mc_segment",
-      "short_description": "Creates Mailchimp audience segments from natural-language descriptions. Use when the user wants to build, define, preview, or save a segment of contacts (e.g. 'create a segment of contacts who opened an email in the last 30 days', 'segment my high-value buyers'). Generates the segment, previews its size, confirms with the user, then saves it. Use mc_insights for read-only analytics questions instead \u2014 this skill builds segments."
+      "short_description": "Creates CampaignHarbor audience segments from natural-language descriptions. Use when the user wants to build, define, preview, or save a segment of contacts (e.g. 'create a segment of contacts who opened an email in the last 30 days', 'segment my high-value buyers'). Generates the segment, previews its size, confirms with the user, then saves it. Use mc_insights for read-only analytics questions instead \u2014 this skill builds segments."
     },
     {
       "name": "onboarding_collect_priorities",
-      "short_description": "Priorities sub-step of the onboarding_workflow. Collects the user's top QuickBooks setup priorities, saves them, and MUST hand control back to onboarding_workflow via load_skill('onboarding_workflow') so the workflow can continue to bank-connect and celebration. This skill is not the end of onboarding."
+      "short_description": "Priorities sub-step of the onboarding_workflow. Collects the user's top LedgerNest setup priorities, saves them, and MUST hand control back to onboarding_workflow via load_skill('onboarding_workflow') so the workflow can continue to bank-connect and celebration. This skill is not the end of onboarding."
     },
     {
       "name": "onboarding_collect_profile",
@@ -159,11 +159,11 @@
     },
     {
       "name": "onboarding_skill",
-      "short_description": "Guides new users through QuickBooks company setup. Activates only when system_page_context contains requires_onboarding true. Checks onboarding status, collects missing business profile fields, and saves the profile before proceeding with the original request."
+      "short_description": "Guides new users through LedgerNest company setup. Activates only when system_page_context contains requires_onboarding true. Checks onboarding status, collects missing business profile fields, and saves the profile before proceeding with the original request."
     },
     {
       "name": "onboarding_workflow",
-      "short_description": "Central orchestrator (router) for the multi-step QuickBooks onboarding journey. Decides which onboarding step the user is on and dispatches to the right sub-skill or inline action. Routes business_profile -> onboarding_collect_profile, priorities -> onboarding_collect_priorities, then runs bank_connect inline (render_bank_connect) and celebration inline (render_celebration_card) as the final two steps. Sub-skills MUST return here via load_skill('onboarding_workflow') when their step is complete; this skill re-evaluates onboarding state on every entry. Load this skill whenever the user starts onboarding, resumes onboarding, or a sub-skill hands control back."
+      "short_description": "Central orchestrator (router) for the multi-step LedgerNest onboarding journey. Decides which onboarding step the user is on and dispatches to the right sub-skill or inline action. Routes business_profile -> onboarding_collect_profile, priorities -> onboarding_collect_priorities, then runs bank_connect inline (render_bank_connect) and celebration inline (render_celebration_card) as the final two steps. Sub-skills MUST return here via load_skill('onboarding_workflow') when their step is complete; this skill re-evaluates onboarding state on every entry. Load this skill whenever the user starts onboarding, resumes onboarding, or a sub-skill hands control back."
     },
     {
       "name": "panel_preferences_skill",
@@ -171,7 +171,7 @@
     },
     {
       "name": "payroll_help",
-      "short_description": "Payroll help and guidance \u2014 how-to steps, data lookups, and troubleshooting for QuickBooks Online Payroll. Covers employee pay, deductions, garnishments, employee tax setup/W-4, work location, pay schedules, PTO, timesheets, employment details, employee lifecycle, department and manager info, payroll runs, auto payroll, paychecks, correction to paychecks, direct deposits, and company setup. Answers are personalized with the company's actual data."
+      "short_description": "Payroll help and guidance \u2014 how-to steps, data lookups, and troubleshooting for LedgerNest Online Payroll. Covers employee pay, deductions, garnishments, employee tax setup/W-4, work location, pay schedules, PTO, timesheets, employment details, employee lifecycle, department and manager info, payroll runs, auto payroll, paychecks, correction to paychecks, direct deposits, and company setup. Answers are personalized with the company's actual data."
     },
     {
       "name": "payroll_tax_debits",
@@ -179,7 +179,7 @@
     },
     {
       "name": "payroll_tax_filings",
-      "short_description": "Retrieve and explain payroll tax filing status, form submissions, rejections, due dates, e-file enrollment, W-2 lifecycle, AutoTax behavior, corrections, amendments, FUTA credit reduction, document downloads, and tax form code lookups. Covers federal employee payroll forms (940, 941, 943, 944, W-2, W-3) and all state returns. Does NOT cover 1099 forms. You MUST load this skill for any question about filings, form types or codes, W-2s, archived forms, FUTA credit reduction, or filing compliance \u2014 do NOT answer from memory or general knowledge alone. Filing data is user-specific."
+      "short_description": "Retrieve and explain payroll tax filing status, form submissions, rejections, due dates, e-file enrollment, W-2 lifecycle, TaxPilot behavior, corrections, amendments, FUTA credit reduction, document downloads, and tax form code lookups. Covers federal employee payroll forms (940, 941, 943, 944, W-2, W-3) and all state returns. Does NOT cover 1099 forms. You MUST load this skill for any question about filings, form types or codes, W-2s, archived forms, FUTA credit reduction, or filing compliance \u2014 do NOT answer from memory or general knowledge alone. Filing data is user-specific."
     },
     {
       "name": "payroll_tax_metadata_search",
@@ -191,7 +191,7 @@
     },
     {
       "name": "payroll_tax_setup",
-      "short_description": "Retrieve and explain employer payroll tax setup status, deficiencies, rates, e-sign/POA, e-services enrollment, autotax/autopay configuration, tax account numbers, employer-level tax exemptions (SUI, PFML, withholding, ETT, full jurisdiction), and state/local registration. You MUST load this skill for any question about employer payroll tax setup, managing or disabling autotax/autopay, state tax account numbers, employer tax exemptions, or navigating payroll tax settings \u2014 do NOT answer from memory or general knowledge alone. Payroll tax setup data is user-specific and personalized answers require loading this skill."
+      "short_description": "Retrieve and explain employer payroll tax setup status, deficiencies, rates, e-sign/POA, e-services enrollment, TaxPilot/PayPilot configuration, tax account numbers, employer-level tax exemptions (SUI, PFML, withholding, ETT, full jurisdiction), and state/local registration. You MUST load this skill for any question about employer payroll tax setup, managing or disabling TaxPilot/PayPilot, state tax account numbers, employer tax exemptions, or navigating payroll tax settings \u2014 do NOT answer from memory or general knowledge alone. Payroll tax setup data is user-specific and personalized answers require loading this skill."
     },
     {
       "name": "portfolio_insights",
@@ -203,15 +203,15 @@
     },
     {
       "name": "qrs_active_discovery",
-      "short_description": "Handles all QuickBooks Online plan and Payroll tier questions and direct upgrade requests: upgrading, comparing tiers, deciding which plan is right, whether a feature requires an upgrade, switching from a competitor payroll, comparing QuickBooks Payroll to competitors, and whether a higher tier is worth it. When a user says they want to upgrade or sign up for a plan, this skill responds with a personalized recommendation and a direct upgrade link."
+      "short_description": "Handles all LedgerNest Online plan and Payroll tier questions and direct upgrade requests: upgrading, comparing tiers, deciding which plan is right, whether a feature requires an upgrade, switching from a competitor payroll, comparing LedgerNest Payroll to competitors, and whether a higher tier is worth it. When a user says they want to upgrade or sign up for a plan, this skill responds with a personalized recommendation and a direct upgrade link."
     },
     {
       "name": "report",
-      "short_description": "Answers open-ended analytical questions about QBO data and project-related informational questions. Useful for listing, breakdown, analysis, lookup, aggregation of this data.\nKey reports to use: Transaction List, Profit and Loss, Balance Sheet, Sales, Statement of Cash Flows, A/P Aging Summary, A/R Aging Summary, Open Invoices, Unpaid Bills, Expense, Invoices, Bill, Purchase, Inventory Valuation, Customer Detail, Vendor Detail, Estimates VS Actuals, Project Income Detail, Project Cost Detail and more\n\nAlso the go-to skill for peer benchmarking, industry comparisons, and all prospective business planning questions \u2014 including expected revenue, expenses, or profit for any business type, new business, new location, or geographic expansion. Use this skill for any question about opening a new location or expanding to a new region.\n**NEVER use this skill when the user's intent is to produce a report artifact.** Use create_report_skill instead. This is a HARD RULE to not use this skill if the user says create, run, show, generate, pull, build, or give me a report, regardless of any customizations (splits, filters, grouping, date ranges, comparisons, breakdowns) that follow.\nFor example, if the user asks queries like the ones below, please load \"create_report_skill\"\n  - \"create a balance sheet split by month\"\n  - \"run my P&L\", \"generate my balance sheet\", \"create A/R aging\"\n  - \"give me an expense report for this year\", \"run a transaction list split by customer\"\n  - \"create a report comparing this year vs last year\"\n  - Multiple reports in one turn\n  - Modifying an existing report (e.g. \"switch to cash basis\", \"split it by month\")"
+      "short_description": "Answers open-ended analytical questions about LedgerNest Online data and project-related informational questions. Useful for listing, breakdown, analysis, lookup, aggregation of this data.\nKey reports to use: Transaction List, Profit and Loss, Balance Sheet, Sales, Statement of Cash Flows, A/P Aging Summary, A/R Aging Summary, Open Invoices, Unpaid Bills, Expense, Invoices, Bill, Purchase, Inventory Valuation, Customer Detail, Vendor Detail, Estimates VS Actuals, Project Income Detail, Project Cost Detail and more\n\nAlso the go-to skill for peer benchmarking, industry comparisons, and all prospective business planning questions \u2014 including expected revenue, expenses, or profit for any business type, new business, new location, or geographic expansion. Use this skill for any question about opening a new location or expanding to a new region.\n**NEVER use this skill when the user's intent is to produce a report artifact.** Use create_report_skill instead. This is a HARD RULE to not use this skill if the user says create, run, show, generate, pull, build, or give me a report, regardless of any customizations (splits, filters, grouping, date ranges, comparisons, breakdowns) that follow.\nFor example, if the user asks queries like the ones below, please load \"create_report_skill\"\n  - \"create a balance sheet split by month\"\n  - \"run my P&L\", \"generate my balance sheet\", \"create A/R aging\"\n  - \"give me an expense report for this year\", \"run a transaction list split by customer\"\n  - \"create a report comparing this year vs last year\"\n  - Multiple reports in one turn\n  - Modifying an existing report (e.g. \"switch to cash basis\", \"split it by month\")"
     },
     {
       "name": "retrieval",
-      "short_description": "Lists, counts, and retrieves transactions and entities directly from QBO data. Handles transaction lookups and listings \u2014 expenses, bills, invoices, sales, sales orders, purchase orders, estimates, payments, and credit card charges. Handles entity lookups \u2014 transactions, customers, vendors, employees, contractors, products, accounts, leads, sales tax rates, sales tax groups, sales tax classifications, payment methods (name lookups like \"find payment method Cash\" \u2192 `fetch_payment_methods_gql`), payment terms, and their details such as contact info, addresses, balances, and status. Supports filtering transactions by contact name, address, location, department, class, and custom fields. Also handles overdue/aging filtering, 1099 vendor lookups, fuzzy name search, inventory queries, payment history for specific invoices, and bank-feed queries (matched/excluded transactions)."
+      "short_description": "Lists, counts, and retrieves transactions and entities directly from LedgerNest Online data. Handles transaction lookups and listings \u2014 expenses, bills, invoices, sales, sales orders, purchase orders, estimates, payments, and credit card charges. Handles entity lookups \u2014 transactions, customers, vendors, employees, contractors, products, accounts, leads, sales tax rates, sales tax groups, sales tax classifications, payment methods (name lookups like \"find payment method Cash\" \u2192 `fetch_payment_methods_gql`), payment terms, and their details such as contact info, addresses, balances, and status. Supports filtering transactions by contact name, address, location, department, class, and custom fields. Also handles overdue/aging filtering, 1099 vendor lookups, fuzzy name search, inventory queries, payment history for specific invoices, and bank-feed queries (matched/excluded transactions)."
     },
     {
       "name": "retrieve_bill",
@@ -235,7 +235,7 @@
     },
     {
       "name": "send_invoice_skill",
-      "short_description": "Send invoices to customers via email from QuickBooks. Resolves the invoice by number or from conversation context, looks up the customer's email if not provided, and delivers the invoice. Use this when the user asks to send, email, or deliver an invoice \u2014 including implicit requests like \"send it\" or \"email that invoice\" after creating or updating one."
+      "short_description": "Send invoices to customers via email from LedgerNest. Resolves the invoice by number or from conversation context, looks up the customer's email if not provided, and delivers the invoice. Use this when the user asks to send, email, or deliver an invoice \u2014 including implicit requests like \"send it\" or \"email that invoice\" after creating or updating one."
     },
     {
       "name": "set-base-pay",
@@ -251,11 +251,11 @@
     },
     {
       "name": "uk_income_tax_digital",
-      "short_description": "Manage Making Tax Digital (MTD) for Income Tax \u2014 the UK government (HMRC) programme requiring digital record-keeping and quarterly tax submissions. Check HMRC registration status, quarterly submission deadlines, submission readiness (duplicates, account mapping, miscategorised expenses), self-assessment statements. Covers Income Tax Self Assessment only \u2014 not VAT returns or general QuickBooks how-to questions."
+      "short_description": "Manage Making Tax Digital (MTD) for Income Tax \u2014 the UK government (HMRC) programme requiring digital record-keeping and quarterly tax submissions. Check HMRC registration status, quarterly submission deadlines, submission readiness (duplicates, account mapping, miscategorised expenses), self-assessment statements. Covers Income Tax Self Assessment only \u2014 not VAT returns or general LedgerNest how-to questions."
     },
     {
       "name": "update_invoice_skill",
-      "short_description": "Modify existing invoices in QuickBooks \u2014 add or remove line items, change amounts, set prices, add taxes, update or set dates, apply discounts, change payment terms, update notes, set descriptions, or modify addresses. Use this whenever the user wants to change, update, or set anything on an invoice that already exists, including invoices just created in the current conversation. Also handles implicit requests like \"add another item\" or \"make all items taxable\" that reference the most recent invoice."
+      "short_description": "Modify existing invoices in LedgerNest \u2014 add or remove line items, change amounts, set prices, add taxes, update or set dates, apply discounts, change payment terms, update notes, set descriptions, or modify addresses. Use this whenever the user wants to change, update, or set anything on an invoice that already exists, including invoices just created in the current conversation. Also handles implicit requests like \"add another item\" or \"make all items taxable\" that reference the most recent invoice."
     }
   ]
 }

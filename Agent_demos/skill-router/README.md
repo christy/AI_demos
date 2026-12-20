@@ -2,6 +2,8 @@
 
 A small, local demonstration of skill routing with a synthetic dataset. The sample conversations are fictional; no real user traces are included. The registry snapshot retains skill names and descriptions while omitting internal source metadata.
 
+Product names in the catalog and examples are fictional. Skill names, workflow descriptions, and tool identifiers are retained.
+
 The demo has no external service calls or third-party dependencies. Its baseline ranks labeled examples using lexical similarity; the prompt builder shows how a few-shot prompt can be assembled without sending it to a model.
 
 ## Run
