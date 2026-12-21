@@ -1,28 +1,27 @@
 # Skill Router
 
-Using data from multi-turn user/agent interactions, accurate skill routing before an agent's final reply is a strong predictor of satisfactory agent output.
+Using example user/agent conversations, accurate skill routing before an agent's final reply is a strong predictor of satisfactory agent output.
 
-This demo evaluates a lightweight skill router built with an older, low-cost commercial LLM and a few-shot prompt. The prompt uses balanced sampling of user conversations across 63 skills in a fictional registry.
+This demo evaluates a lightweight skill router built with an older, low-cost commercial LLM and a few-shot prompt. The prompt uses balanced sampling of user conversations with a fictional registry.
 
 ## Evaluation Methodology
 
-Once the user and agent complete the turns needed to determine intent, two approaches are compared against human identified correct skill-routing:
+Once the user and agent complete the turns needed to determine intent, two approaches are compared against correct skill-routing:
 
-- Baseline: Existing skill routing.
-- Experiment: The skill selected by this demo's few-shot prompt + cheap, older LLM.
+- Baseline: Existing skill routing and final response determined by the same LLM.
+- Experiment: The skill selected by this demo's few-shot prompt with cheap, older LLM injected before the final response.
 
 Product names in the catalog and user chats are fictional.
 
 ## Results
 
-- Baseline (existing agent, newer/more expensive LLMs): **68%** accuracy
-- Experiment (few-shot router, older/lower-cost LLM): **79%** accuracy
+**Baseline** (existing agent with newer/more expensive LLMs) vs. **Experiment** (inject a few-shot router with an older/lower-cost LLM): experiment achieved a double-digit relative improvement in skill-routing accuracy.
 
-That was a **+16.2% relative improvement** in skill-routing accuracy just by adding a few examples into the prompt. Results may vary on your own data.
+Results may vary on your own data.
 
 ## Implications
 
-- Agent output quality might be improved up to 16% by adding a few-shot prompt technique - without upgrading to newer or more expensive LLMs.
+- Agent output quality might be improved by adding a few-shot prompt technique.
 - Offloading intent/skill routing to a smaller, cheaper model could reduce both inference costs and response time before the final agent reply.
 - A self-improving feedback loop: Continuously sampling recent conversations might keep the skill router aligned with shifting user behavior and newly added skills.
 
